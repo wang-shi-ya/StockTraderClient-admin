@@ -1,0 +1,10 @@
+release/main.o
+release/adminlogindialog.o
+release/admindbmanager.o
+release/adminconnectionpool.o
+release/adminmainwindow.o
+release/qrc_resources.o
+release/moc_adminlogindialog.o
+release/moc_admindbmanager.o
+release/moc_adminconnectionpool.o
+release/moc_adminmainwindow.o

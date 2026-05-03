@@ -1,0 +1,10 @@
+debug/main.o
+debug/adminlogindialog.o
+debug/admindbmanager.o
+debug/adminconnectionpool.o
+debug/adminmainwindow.o
+debug/qrc_resources.o
+debug/moc_adminlogindialog.o
+debug/moc_admindbmanager.o
+debug/moc_adminconnectionpool.o
+debug/moc_adminmainwindow.o
